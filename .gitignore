@@ -1,0 +1,15 @@
+# PyCharm IDE files
+.idea/
+
+# Python bytecode & cache
+pycache/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
